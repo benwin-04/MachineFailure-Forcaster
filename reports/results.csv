@@ -1,0 +1,4 @@
+method,threshold,detected,recall,recall_95ci,median_lead_h,false_alarms_per_day,pr_auc,brier
+usage_age,0.084,11/19,0.58,0.36-0.77,10.0,0.072,0.289,0.034
+classifier,0.132,19/19,1.0,0.83-1.00,11.0,0.115,0.701,0.0199
+isolation_forest,0.303,10/19,0.53,0.32-0.73,6.0,0.043,0.373,0.0311

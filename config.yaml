@@ -1,0 +1,10 @@
+# Placeholders: replace with your mentor's values
+seed: 42
+horizon: 24            # operating hours
+machines: 20
+hours_per_machine: 3000
+split: [12, 4, 4]      # train, validation, test machines
+tech_hours: 6          # per day
+hours_per_inspection: 2
+cost_inspection: 1
+cost_missed: 10
