@@ -1,0 +1,24 @@
+# Workshop palette: enamel teal for actions, navy control rail, cool concrete background.
+# Red, amber, green and slate are kept for machine status only.
+[theme]
+base = "light"
+primaryColor = "#0B6E75"
+backgroundColor = "#EDF0F3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#102A43"
+borderColor = "#C3CDD8"
+showWidgetBorder = true
+baseRadius = "8px"
+
+[theme.sidebar]
+backgroundColor = "#102A43"
+secondaryBackgroundColor = "#1B3A57"
+textColor = "#F0F4F8"
+borderColor = "#3E5C78"
+primaryColor = "#3FB8C0"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

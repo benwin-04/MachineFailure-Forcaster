@@ -1,4 +1,4 @@
-error,machine_id,timestamp,p,age,vib_delta,temp_delta
-false alarm,M01,2025-02-24 10:00:00,0.1907152846689875,433,0.7025000000000001,8.003333333333337
-false alarm,M01,2025-02-28 14:00:00,0.20755557386147275,469,0.8063333333333333,7.598333333333336
-false alarm,M01,2025-04-18 16:00:00,0.20352419295999627,360,0.6873333333333336,8.279166666666661
+error,machine_id,timestamp,risk,age,vib_delta,temp_delta,hours_to_fault
+false alarm 1 h before the window; next alert only 1 h before the fault,M13,2025-03-06 12:00:00,0.2,515,0.85,7.93,25.0
+"false alarm, cycle ended with no fault",M17,2025-12-10 13:00:00,0.27,314,0.48,3.22,
+"false alarm, fault more than 72 h later",M01,2025-12-29 13:00:00,0.21,401,0.72,6.24,80.0

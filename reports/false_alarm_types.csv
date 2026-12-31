@@ -1,0 +1,4 @@
+false_alarm_type,count
+early warning: fault 25 to 72 h later,34
+fault more than 72 h later,7
+cycle ended with no fault,2

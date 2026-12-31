@@ -1,0 +1,9 @@
+missed_to_wasted_cost,method,alert_level,detected,false_alarms
+2:1,Classifier risk,0.648,12/19,3
+2:1,Vibration-rise rule,0.294,18/19,23
+5:1,Classifier risk,0.378,15/19,20
+5:1,Vibration-rise rule,0.294,18/19,23
+10:1,Classifier risk,0.132,19/19,43
+10:1,Vibration-rise rule,0.294,18/19,23
+20:1,Classifier risk,0.132,19/19,43
+20:1,Vibration-rise rule,0.294,18/19,23

@@ -1,0 +1,48 @@
+Run on 2026-12-31 09:17 | Linux | Python 3.13.18 | scikit-learn 1.10.0 | pandas 3.1.2 | streamlit 1.69.0
+
+AT-01  Maintenance resets vibration readings (M17, first reset)
+ operating_hours  cycle maintenance_event  vibration  age  vib_24  vib_delta
+             441      0              none      3.303  441   3.157      0.850
+             442      0              none      3.171  442   3.157      0.940
+             443      0              none      3.397  443   3.171      0.993
+             444      0        corrective      3.255  444   3.185      0.984
+             445      1              none      2.503    0   2.503      0.000
+             446      1              none      2.449    1   2.476      0.000
+             447      1              none      2.429    2   2.460      0.000
+             448      1              none      2.294    3   2.419      0.000
+  Result: age returns to 0 and the averages restart from the first reading after the reset.
+
+AT-02  A new machine has no failure history
+  NEW-01 at hour 119: No alert (risk 0.2%)
+      limit stated: Machine was not part of the data used to build the model
+      limit stated: No failure history for this machine
+
+  Same machine with both sensors silent for its last 8 readings:
+  NEW-01 at hour 119: Cannot assess (risk 0.3%)
+      limit stated: Machine was not part of the data used to build the model
+      limit stated: No failure history for this machine
+      limit stated: No sensor readings in the last 6 readings: risk cannot be assessed
+
+AT-03  Technician capacity is reduced (held-out machines, full replay)
+ tech_hours  inspections  faults_caught  faults_missed  wasted  cost
+          6           54             19              0      34    34
+          4           54             19              0      34    34
+          2           52             18              1      33    43
+          0            0              0             19       0   190
+  cost = 10 x missed faults + 1 x inspections with no fault within 24 h
+
+  One day at hour 439, 6 h then 2 h:
+  -- 6 technician hours
+  M01 at hour 439: Inspect today (risk 18.2%)
+  M08 at hour 439: No alert (risk 1.9%)
+  M13 at hour 439: No alert (risk 0.4%)
+  M17 at hour 439: Inspect today (risk 79.8%)
+  -- 2 technician hours
+  M01 at hour 439: Waiting for technician (risk 18.2%)
+  M08 at hour 439: No alert (risk 1.9%)
+  M13 at hour 439: No alert (risk 0.4%)
+  M17 at hour 439: Inspect today (risk 79.8%)
+
+NFR-03  Human override (one inspection slot, risks A=0.9, B=0.5, C=0.01, alert level 0.1)
+  model plan       : {'A': 'Inspect today', 'B': 'Waiting for technician', 'C': 'No alert'}
+  after skipping A : {'A': 'Skipped by reviewer', 'B': 'Inspect today', 'C': 'No alert'}

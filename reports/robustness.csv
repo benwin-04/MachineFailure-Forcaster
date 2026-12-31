@@ -1,0 +1,5 @@
+method,caught,faults,recall,lowest_recall,highest_recall,false_alarms_per_day,test_cost
+usage_age,100,182,0.549,0.0,0.95,0.169,1453
+vib_rule,165,182,0.907,0.778,1.0,0.05,359
+classifier,162,182,0.89,0.722,1.0,0.074,478
+isolation_forest,131,182,0.72,0.5,1.0,0.099,882

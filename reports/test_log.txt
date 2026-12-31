@@ -1,2 +1,38 @@
-....                                                                     [100%]
-4 passed in 2.31s
+Run on 2026-12-31 09:17 | Linux | Python 3.13.18 | scikit-learn 1.10.0 | pandas 3.1.2 | streamlit 1.69.0
+
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/claude/venv/bin/python
+rootdir: /home/claude/proj
+plugins: anyio-4.17.0
+collecting ... collected 28 items
+
+test_project.py::test_fr01_labels_follow_the_horizon PASSED              [  3%]
+test_project.py::test_fr01_censored_tail_is_unknown_not_negative PASSED  [  7%]
+test_project.py::test_at01_every_reset_starts_fresh_features PASSED      [ 10%]
+test_project.py::test_at01_readings_before_a_reset_do_not_cross_it PASSED [ 14%]
+test_project.py::test_nfr01_future_readings_do_not_change_features PASSED [ 17%]
+test_project.py::test_nfr01_post_fault_readings_do_not_reach_pre_fault_features PASSED [ 21%]
+test_project.py::test_fr02_baseline_classifier_and_other_methods_give_probabilities PASSED [ 25%]
+test_project.py::test_fr03_machines_are_held_out_and_false_alarms_reported PASSED [ 28%]
+test_project.py::test_fr04_daily_inspections_fit_technician_hours[0] PASSED [ 32%]
+test_project.py::test_fr04_daily_inspections_fit_technician_hours[2] PASSED [ 35%]
+test_project.py::test_fr04_daily_inspections_fit_technician_hours[4] PASSED [ 39%]
+test_project.py::test_fr04_daily_inspections_fit_technician_hours[6] PASSED [ 42%]
+test_project.py::test_at03_less_capacity_never_catches_more PASSED       [ 46%]
+test_project.py::test_at02_new_machine_states_its_limits PASSED          [ 50%]
+test_project.py::test_at02_no_sensor_data_is_not_shown_as_safe PASSED    [ 53%]
+test_project.py::test_fr05_alert_has_confidence_lead_time_and_factors PASSED [ 57%]
+test_project.py::test_nfr03_human_override_changes_the_plan PASSED       [ 60%]
+test_project.py::test_nfr03_dashboard_writes_the_audit_log PASSED        [ 64%]
+test_project.py::test_nfr02_dashboard_states_it_cannot_guarantee_prevention PASSED [ 67%]
+test_project.py::test_t6_bad_input_gives_a_clear_message[missing-column] PASSED [ 71%]
+test_project.py::test_t6_bad_input_gives_a_clear_message[text-in-load] PASSED [ 75%]
+test_project.py::test_t6_bad_input_gives_a_clear_message[negative-vibration] PASSED [ 78%]
+test_project.py::test_t6_bad_input_gives_a_clear_message[unknown-event] PASSED [ 82%]
+test_project.py::test_t6_bad_input_gives_a_clear_message[empty-file] PASSED [ 85%]
+test_project.py::test_t6_bad_input_gives_a_clear_message[duplicate-row] PASSED [ 89%]
+test_project.py::test_t6_blank_maintenance_event_means_none PASSED       [ 92%]
+test_project.py::test_t6_model_is_refused_after_config_changes PASSED    [ 96%]
+test_project.py::test_viva_trace_named_like_the_default_file_still_runs PASSED [100%]
+
+============================= 28 passed in 11.46s ==============================

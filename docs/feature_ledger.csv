@@ -1,0 +1,14 @@
+feature,uses,window,missing_values,available_at_prediction_time
+age (hours since maintenance),"operating_hours, earlier events",since last reset,not applicable,Yes: resets come from earlier rows
+load,load,current reading,passed to model as missing,Yes
+load_24,load,last 24 readings,skipped in mean,Yes: past and current only
+missing_6,"vibration, temperature",last 6 readings,this counts them,Yes: past and current only
+"vib_6, temp_6","vibration, temperature","mean, last 6","skipped, never back-filled",Yes: past and current only
+"vib_24, temp_24","vibration, temperature","mean, last 24","skipped, never back-filled",Yes: past and current only
+"vib_std, temp_std","vibration, temperature","spread, last 24",needs 2 readings,Yes: past and current only
+"vib_delta, temp_delta","vibration, temperature",6-reading mean minus mean of first 24 after reset,"skipped, never back-filled",Yes: baseline uses only readings so far
+fault_date,,,,Excluded: It is the outcome being predicted. Used only to label rows and close cycles.
+censoring_flag,,,,Excluded: Known only after a cycle has ended.
+maintenance_event,,,,"Excluded: Only marks where a new cycle starts, from the next row on."
+timestamp,,,,Excluded: Only groups readings into days for scheduling.
+machine_id,,,,Excluded: Would not carry over to a new machine.

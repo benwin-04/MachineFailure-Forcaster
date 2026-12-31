@@ -1,0 +1,12 @@
+subset,value,rows,positive_rows,row_recall,row_false_positive_rate,false_alarms
+machine,M01,2927,144,0.92,0.052,12
+machine,M08,2877,72,1.0,0.059,10
+machine,M13,2923,120,0.76,0.034,9
+machine,M17,2876,120,0.86,0.037,12
+hours since maintenance,0-167,4848,0,,0.0,0
+hours since maintenance,168-335,3796,0,,0.001,2
+hours since maintenance,336+,2959,456,0.88,0.201,41
+sensor gaps in last 6 h,none,10170,416,0.88,0.047,38
+sensor gaps in last 6 h,some,1433,40,0.8,0.039,5
+"average load, last 24 h",0.55 or more,5837,139,0.85,0.042,23
+"average load, last 24 h",below 0.55,5766,317,0.89,0.049,20

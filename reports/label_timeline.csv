@@ -1,0 +1,171 @@
+machine_id,cycle,part,first_hour,last_hour,ended_by,censored,positive_from_hour,unknown_from_hour
+M00,0,train,0,453,fault,0,429,
+M00,1,train,454,574,preventive maintenance,1,,551
+M00,2,train,575,685,preventive maintenance,1,,662
+M00,3,train,686,756,preventive maintenance,1,,733
+M00,4,train,757,1208,fault,0,1184,
+M00,5,train,1209,1617,fault,0,1593,
+M00,6,train,1618,2005,fault,0,1981,
+M00,7,train,2006,2008,fault,0,2006,
+M00,8,train,2009,2386,fault,0,2362,
+M00,9,train,2387,2800,fault,0,2776,
+M00,10,train,2801,2999,end of data,1,,2976
+M01,0,test,0,502,fault,0,478,
+M01,1,test,503,908,fault,0,884,
+M01,2,test,909,1033,preventive maintenance,1,,1010
+M01,3,test,1034,1520,fault,0,1496,
+M01,4,test,1521,1968,fault,0,1944,
+M01,5,test,1969,2005,preventive maintenance,1,,1982
+M01,6,test,2006,2498,fault,0,2474,
+M01,7,test,2499,2980,fault,0,2956,
+M01,8,test,2981,2999,end of data,1,,2981
+M02,0,val,0,51,preventive maintenance,1,,28
+M02,1,val,52,606,preventive maintenance,1,,583
+M02,2,val,607,715,preventive maintenance,1,,692
+M02,3,val,716,1263,fault,0,1239,
+M02,4,val,1264,1764,fault,0,1740,
+M02,5,val,1765,2371,fault,0,2347,
+M02,6,val,2372,2931,fault,0,2907,
+M02,7,val,2932,2985,preventive maintenance,1,,2962
+M02,8,val,2986,2999,end of data,1,,2986
+M03,0,train,0,424,fault,0,400,
+M03,1,train,425,844,fault,0,820,
+M03,2,train,845,1114,preventive maintenance,1,,1091
+M03,3,train,1115,1521,fault,0,1497,
+M03,4,train,1522,1905,fault,0,1881,
+M03,5,train,1906,2266,preventive maintenance,1,,2243
+M03,6,train,2267,2473,preventive maintenance,1,,2450
+M03,7,train,2474,2866,fault,0,2842,
+M03,8,train,2867,2999,end of data,1,,2976
+M04,0,val,0,614,fault,0,590,
+M04,1,val,615,743,preventive maintenance,1,,720
+M04,2,val,744,1052,preventive maintenance,1,,1029
+M04,3,val,1053,1160,preventive maintenance,1,,1137
+M04,4,val,1161,1289,preventive maintenance,1,,1266
+M04,5,val,1290,1387,preventive maintenance,1,,1364
+M04,6,val,1388,2028,fault,0,2004,
+M04,7,val,2029,2537,fault,0,2513,
+M04,8,val,2538,2999,end of data,1,,2976
+M05,0,train,0,438,fault,0,414,
+M05,1,train,439,893,fault,0,869,
+M05,2,train,894,1344,fault,0,1320,
+M05,3,train,1345,1832,fault,0,1808,
+M05,4,train,1833,1975,preventive maintenance,1,,1952
+M05,5,train,1976,2258,preventive maintenance,1,,2235
+M05,6,train,2259,2544,preventive maintenance,1,,2521
+M05,7,train,2545,2974,fault,0,2950,
+M05,8,train,2975,2999,end of data,1,,2976
+M06,0,train,0,98,preventive maintenance,1,,75
+M06,1,train,99,616,preventive maintenance,1,,593
+M06,2,train,617,1108,fault,0,1084,
+M06,3,train,1109,1647,fault,0,1623,
+M06,4,train,1648,1927,preventive maintenance,1,,1904
+M06,5,train,1928,2130,preventive maintenance,1,,2107
+M06,6,train,2131,2496,preventive maintenance,1,,2473
+M06,7,train,2497,2999,end of data,1,,2976
+M07,0,train,0,544,fault,0,520,
+M07,1,train,545,556,preventive maintenance,1,,545
+M07,2,train,557,1078,fault,0,1054,
+M07,3,train,1079,1533,preventive maintenance,1,,1510
+M07,4,train,1534,2031,fault,0,2007,
+M07,5,train,2032,2625,fault,0,2601,
+M07,6,train,2626,2761,preventive maintenance,1,,2738
+M07,7,train,2762,2999,end of data,1,,2976
+M08,0,test,0,199,preventive maintenance,1,,176
+M08,1,test,200,287,preventive maintenance,1,,264
+M08,2,test,288,493,preventive maintenance,1,,470
+M08,3,test,494,677,preventive maintenance,1,,654
+M08,4,test,678,1306,fault,0,1282,
+M08,5,test,1307,1941,fault,0,1917,
+M08,6,test,1942,2604,fault,0,2580,
+M08,7,test,2605,2999,end of data,1,,2976
+M09,0,train,0,13,preventive maintenance,1,,0
+M09,1,train,14,342,preventive maintenance,1,,319
+M09,2,train,343,711,preventive maintenance,1,,688
+M09,3,train,712,1046,preventive maintenance,1,,1023
+M09,4,train,1047,1400,preventive maintenance,1,,1377
+M09,5,train,1401,1457,preventive maintenance,1,,1434
+M09,6,train,1458,2051,fault,0,2027,
+M09,7,train,2052,2222,fault,0,2198,
+M09,8,train,2223,2742,preventive maintenance,1,,2719
+M09,9,train,2743,2999,end of data,1,,2976
+M10,0,train,0,404,preventive maintenance,1,,381
+M10,1,train,405,639,preventive maintenance,1,,616
+M10,2,train,640,979,fault,0,955,
+M10,3,train,980,1098,preventive maintenance,1,,1075
+M10,4,train,1099,1472,fault,0,1448,
+M10,5,train,1473,1858,fault,0,1834,
+M10,6,train,1859,2257,fault,0,2233,
+M10,7,train,2258,2648,fault,0,2624,
+M10,8,train,2649,2959,fault,0,2935,
+M10,9,train,2960,2999,end of data,1,,2976
+M11,0,val,0,354,preventive maintenance,1,,331
+M11,1,val,355,388,preventive maintenance,1,,365
+M11,2,val,389,855,preventive maintenance,1,,832
+M11,3,val,856,1535,fault,0,1511,
+M11,4,val,1536,1550,preventive maintenance,1,,1536
+M11,5,val,1551,1799,preventive maintenance,1,,1776
+M11,6,val,1800,2379,fault,0,2355,
+M11,7,val,2380,2797,preventive maintenance,1,,2774
+M11,8,val,2798,2999,end of data,1,,2976
+M12,0,train,0,464,preventive maintenance,1,,441
+M12,1,train,465,733,preventive maintenance,1,,710
+M12,2,train,734,1348,fault,0,1324,
+M12,3,train,1349,1968,fault,0,1944,
+M12,4,train,1969,2619,fault,0,2595,
+M12,5,train,2620,2697,preventive maintenance,1,,2674
+M12,6,train,2698,2999,end of data,1,,2976
+M13,0,test,0,540,fault,0,516,
+M13,1,test,541,923,preventive maintenance,1,,900
+M13,2,test,924,1400,fault,0,1376,
+M13,3,test,1401,1503,preventive maintenance,1,,1480
+M13,4,test,1504,1960,fault,0,1936,
+M13,5,test,1961,2387,fault,0,2363,
+M13,6,test,2388,2896,fault,0,2872,
+M13,7,test,2897,2999,end of data,1,,2976
+M14,0,train,0,64,preventive maintenance,1,,41
+M14,1,train,65,456,fault,0,432,
+M14,2,train,457,819,preventive maintenance,1,,796
+M14,3,train,820,1253,fault,0,1229,
+M14,4,train,1254,1719,fault,0,1695,
+M14,5,train,1720,2162,fault,0,2138,
+M14,6,train,2163,2620,fault,0,2596,
+M14,7,train,2621,2999,end of data,1,,2976
+M15,0,train,0,532,preventive maintenance,1,,509
+M15,1,train,533,1202,fault,0,1178,
+M15,2,train,1203,1853,fault,0,1829,
+M15,3,train,1854,1865,preventive maintenance,1,,1854
+M15,4,train,1866,1941,preventive maintenance,1,,1918
+M15,5,train,1942,2088,preventive maintenance,1,,2065
+M15,6,train,2089,2732,fault,0,2708,
+M15,7,train,2733,2999,end of data,1,,2976
+M16,0,train,0,679,fault,0,655,
+M16,1,train,680,1339,fault,0,1315,
+M16,2,train,1340,1916,fault,0,1892,
+M16,3,train,1917,2526,fault,0,2502,
+M16,4,train,2527,2999,end of data,1,,2976
+M17,0,test,0,444,fault,0,420,
+M17,1,test,445,883,fault,0,859,
+M17,2,test,884,913,preventive maintenance,1,,890
+M17,3,test,914,1183,preventive maintenance,1,,1160
+M17,4,test,1184,1600,fault,0,1576,
+M17,5,test,1601,1623,preventive maintenance,1,,1601
+M17,6,test,1624,1995,fault,0,1971,
+M17,7,test,1996,2433,fault,0,2409,
+M17,8,test,2434,2829,preventive maintenance,1,,2806
+M17,9,test,2830,2999,end of data,1,,2976
+M18,0,val,0,528,fault,0,504,
+M18,1,val,529,1095,fault,0,1071,
+M18,2,val,1096,1301,preventive maintenance,1,,1278
+M18,3,val,1302,1798,fault,0,1774,
+M18,4,val,1799,2259,fault,0,2235,
+M18,5,val,2260,2739,fault,0,2715,
+M18,6,val,2740,2999,end of data,1,,2976
+M19,0,train,0,553,fault,0,529,
+M19,1,train,554,1069,fault,0,1045,
+M19,2,train,1070,1570,fault,0,1546,
+M19,3,train,1571,2023,fault,0,1999,
+M19,4,train,2024,2151,preventive maintenance,1,,2128
+M19,5,train,2152,2496,fault,0,2472,
+M19,6,train,2497,2985,fault,0,2961,
+M19,7,train,2986,2999,end of data,1,,2986

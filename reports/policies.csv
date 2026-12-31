@@ -1,0 +1,11 @@
+policy,tech_hours,inspections,faults_caught,faults_missed,wasted,cost
+Classifier risk,6,54,19,0,34,34
+Vibration-rise rule,6,34,18,1,15,25
+Usage age,6,37,11,8,26,106
+Isolation Forest,6,13,5,14,8,148
+"Fixed interval (every 24 h, no model)",6,500,19,0,465,465
+Classifier risk,2,52,18,1,33,43
+Vibration-rise rule,2,33,18,1,14,24
+Usage age,2,35,11,8,24,104
+Isolation Forest,2,13,5,14,8,148
+"Fixed interval (every 24 h, no model)",2,375,13,6,350,410

@@ -1,2 +1,5 @@
 __pycache__/
 .pytest_cache/
+.venv/
+reports/audit_log*
+reports/replay/
